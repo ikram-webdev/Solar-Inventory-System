@@ -1,0 +1,35 @@
+[
+    {
+        "name": "Basic Plans",
+        "price": 120,
+        "units": 200,
+        "plates": "5 items",
+        "battery": "not included",
+        "invertor": "Small",
+        "image": "gallery-1.jpg",
+        "cables": "included",
+        "sun": "Required"
+    },
+    {
+        "name": "Standard Plans",
+        "price": 160,
+        "units": 300,
+        "plates": "7 items",
+        "battery": "not included",
+        "invertor": "Normal",
+        "image": "gallery-2.jpg",
+        "cables": "included",
+        "sun": "Required"
+    },
+    {
+        "name": "Premium Plans",
+        "price": 200,
+        "units": 400,
+        "plates": "10 items",
+        "battery": "not included",
+        "invertor": "Big",
+        "image": "gallery-3.jpg",
+        "cables": "included",
+        "sun": "Required"
+    }
+]

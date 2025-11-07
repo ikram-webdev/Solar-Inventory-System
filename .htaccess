@@ -1,0 +1,11 @@
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*)\.html$ $1.php [L]
+RewriteRule ^(.*)\.php$ $1.php [L]
+
+RewriteEngine On
+
+# If file doesn't exist in root but exists in images/, serve from images/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond images/%{REQUEST_URI} -f
+RewriteRule ^(.+\.(png|jpg|jpeg|gif|svg|webp))$ images/$1 [L]
